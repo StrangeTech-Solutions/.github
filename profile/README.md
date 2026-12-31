@@ -49,6 +49,7 @@ Founded and led by **Ayush** (Computer Science & Data Analytics, IIT Patna), the
 | [pharma-sample-3](https://github.com/StrangeTech-Solutions/pharma-sample-3) | Online pharmacy frontend sample built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-3.vercel.app](https://pharma-sample-3.vercel.app) | Sample |
 | [pharma-sample-4](https://github.com/StrangeTech-Solutions/pharma-sample-4) | Pharmacy demo application built with React, Vite, and Tailwind CSS, deployed on Vercel | [pharma-sample-4.vercel.app](https://pharma-sample-4.vercel.app) | Sample |
 | [pharma-sample-5](https://github.com/StrangeTech-Solutions/pharma-sample-5) | Pharmacy web platform built with Next.js 16 and Tailwind CSS, deployed on Vercel | [pharma-sample-5.vercel.app](https://pharma-sample-5.vercel.app) | Sample |
+| [pharma-sample-6](https://github.com/StrangeTech-Solutions/pharma-sample-6) | Pharmacy storefront and searchable medicine stock directory built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-6.vercel.app](https://pharma-sample-6.vercel.app) | Sample |
 
 ---
 
