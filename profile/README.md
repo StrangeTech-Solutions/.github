@@ -43,7 +43,6 @@ Founded and led by **Ayush** (Computer Science & Data Analytics, IIT Patna), the
 
 | Project | Description | Live | Sector |
 | :--- | :--- | :--- | :--- |
-| [strangetech-solutions](https://github.com/StrangeTech-Solutions/strangetech-solutions) | Official corporate website built with semantic HTML5, CSS3, and vanilla JavaScript, deployed on Cloudflare Pages | [strangetech-solutions.pages.dev](https://strangetech-solutions.pages.dev) | Organization |
 | [pharma-sample-6](https://github.com/StrangeTech-Solutions/pharma-sample-6) | Pharmacy storefront and searchable medicine stock directory built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-6.vercel.app](https://pharma-sample-6.vercel.app) | Pharma |
 | [real-estate-sample-1](https://github.com/StrangeTech-Solutions/real-estate-sample-1) | Real estate agency website with property listings and inquiry layout, deployed on Vercel | [real-estate-sample-1-nu.vercel.app](https://real-estate-sample-1-nu.vercel.app) | Real Estate |
 | [gym-sample-1](https://github.com/StrangeTech-Solutions/gym-sample-1) | Gym and fitness center website showcasing programs, trainers, and membership plans, deployed on Vercel | [gym-sample-1-delta.vercel.app](https://gym-sample-1-delta.vercel.app) | Gym & Fitness |
