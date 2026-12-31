@@ -65,10 +65,9 @@ Founded in 2011, **StrangeTech Solutions** operates on a direct-delivery model: 
 
 | Channel | Details |
 | :--- | :--- |
-| **Website** | [strangetech-solutions.pages.dev](https://strangetech-solutions.pages.dev) |
-| **Project Inquiries** | [strangetech-solutions.pages.dev/#contact](https://strangetech-solutions.pages.dev/#contact) |
-| **Email** | [ayush_24a12res897@iitp.ac.in](mailto:ayush_24a12res897@iitp.ac.in) |
-| **Founder Portfolio** | [ayushcmd.me](https://ayushcmd.me) |
+| **Website** | [strangetechsolutions.online](https://strangetechsolutions.online) |
+| **Project Inquiries** | [strangetechsolutions.online/#contact](https://strangetechsolutions.online/#contact) |
+| **Email** | [contact@strangetechsolutions.online](mailto:contact@strangetechsolutions.online) |
 
 <br />
 

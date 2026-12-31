@@ -11,6 +11,6 @@ This repository stores organization-wide community health files and the public p
 
 ## Links
 
-- **Website:** [strangetech-solutions.pages.dev](https://strangetech-solutions.pages.dev)
-- **Inquiries:** [strangetech-solutions.pages.dev/#contact](https://strangetech-solutions.pages.dev/#contact)
-- **Email:** [ayush_24a12res897@iitp.ac.in](mailto:ayush_24a12res897@iitp.ac.in)
+- **Website:** [strangetechsolutions.online](https://strangetechsolutions.online)
+- **Inquiries:** [strangetechsolutions.online/#contact](https://strangetechsolutions.online/#contact)
+- **Email:** [contact@strangetechsolutions.online](mailto:contact@strangetechsolutions.online)
