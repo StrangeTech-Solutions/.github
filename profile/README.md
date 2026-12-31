@@ -44,8 +44,11 @@ Founded and led by **Ayush** (Computer Science & Data Analytics, IIT Patna), the
 | Project | Description | Type |
 | :--- | :--- | :--- |
 | [strangetech-solutions](https://github.com/StrangeTech-Solutions/strangetech-solutions) | Official corporate website built with semantic HTML5, CSS3, and vanilla JavaScript, deployed on Cloudflare Pages | Organization |
-| [ayushcmd.me](https://ayushcmd.me) | Multi-theme personal portfolio and engineering showcase built by the founder | Founder Project |
-| [CommodityChain](https://commoditychain.vercel.app) | Live data tracker illustrating the impact of commodity price movements in India | Founder Project |
+| [pharma-sample-1](https://github.com/StrangeTech-Solutions/pharma-sample-1) ([Live](https://pharma-sample-1.vercel.app)) | Pharmaceutical compliance and web platform sample deployed on Vercel | Sample |
+| [pharma-sample-2](https://github.com/StrangeTech-Solutions/pharma-sample-2) ([Live](https://pharma-sample-2.vercel.app)) | Pharma medicine storefront website built with HTML5 and CSS3, deployed on Vercel | Sample |
+| [pharma-sample-3](https://github.com/StrangeTech-Solutions/pharma-sample-3) ([Live](https://pharma-sample-3.vercel.app)) | Online pharmacy frontend sample built with HTML5, CSS3, and JavaScript, deployed on Vercel | Sample |
+| [pharma-sample-4](https://github.com/StrangeTech-Solutions/pharma-sample-4) ([Live](https://pharma-sample-4.vercel.app)) | Pharmacy demo application built with React, Vite, and Tailwind CSS, deployed on Vercel | Sample |
+| [pharma-sample-5](https://github.com/StrangeTech-Solutions/pharma-sample-5) ([Live](https://pharma-sample-5.vercel.app)) | Pharmacy web platform built with Next.js 16 and Tailwind CSS, deployed on Vercel | Sample |
 
 ---
 
