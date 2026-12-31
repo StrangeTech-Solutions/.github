@@ -41,15 +41,15 @@ Founded and led by **Ayush** (Computer Science & Data Analytics, IIT Patna), the
 
 ## Repositories & Selected Work
 
-| Project | Description | Live | Type |
+| Project | Description | Live | Sector |
 | :--- | :--- | :--- | :--- |
 | [strangetech-solutions](https://github.com/StrangeTech-Solutions/strangetech-solutions) | Official corporate website built with semantic HTML5, CSS3, and vanilla JavaScript, deployed on Cloudflare Pages | [strangetech-solutions.pages.dev](https://strangetech-solutions.pages.dev) | Organization |
-| [pharma-sample-1](https://github.com/StrangeTech-Solutions/pharma-sample-1) | Pharmaceutical compliance and web platform sample deployed on Vercel | [pharma-sample-1.vercel.app](https://pharma-sample-1.vercel.app) | Sample |
-| [pharma-sample-2](https://github.com/StrangeTech-Solutions/pharma-sample-2) | Pharma medicine storefront website built with HTML5 and CSS3, deployed on Vercel | [pharma-sample-2.vercel.app](https://pharma-sample-2.vercel.app) | Sample |
-| [pharma-sample-3](https://github.com/StrangeTech-Solutions/pharma-sample-3) | Online pharmacy frontend sample built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-3.vercel.app](https://pharma-sample-3.vercel.app) | Sample |
-| [pharma-sample-4](https://github.com/StrangeTech-Solutions/pharma-sample-4) | Pharmacy demo application built with React, Vite, and Tailwind CSS, deployed on Vercel | [pharma-sample-4.vercel.app](https://pharma-sample-4.vercel.app) | Sample |
-| [pharma-sample-5](https://github.com/StrangeTech-Solutions/pharma-sample-5) | Pharmacy web platform built with Next.js 16 and Tailwind CSS, deployed on Vercel | [pharma-sample-5.vercel.app](https://pharma-sample-5.vercel.app) | Sample |
-| [pharma-sample-6](https://github.com/StrangeTech-Solutions/pharma-sample-6) | Pharmacy storefront and searchable medicine stock directory built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-6.vercel.app](https://pharma-sample-6.vercel.app) | Sample |
+| [pharma-sample-6](https://github.com/StrangeTech-Solutions/pharma-sample-6) | Pharmacy storefront and searchable medicine stock directory built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-6.vercel.app](https://pharma-sample-6.vercel.app) | Pharma |
+| [real-estate-sample-1](https://github.com/StrangeTech-Solutions/real-estate-sample-1) | Real estate agency website with property listings and inquiry layout, deployed on Vercel | [real-estate-sample-1-nu.vercel.app](https://real-estate-sample-1-nu.vercel.app) | Real Estate |
+| [gym-sample-1](https://github.com/StrangeTech-Solutions/gym-sample-1) | Gym and fitness center website showcasing programs, trainers, and membership plans, deployed on Vercel | [gym-sample-1-delta.vercel.app](https://gym-sample-1-delta.vercel.app) | Gym & Fitness |
+| [travel-sample-1](https://github.com/StrangeTech-Solutions/travel-sample-1) | Travel agency template highlighting destinations, packages, and bookings, deployed on Vercel | [travel-sample-1.vercel.app](https://travel-sample-1.vercel.app) | Travel |
+| [photography-sample-1](https://github.com/StrangeTech-Solutions/photography-sample-1) | Photography portfolio and studio showcase website, deployed on Vercel | [photography-sample-1.vercel.app](https://photography-sample-1.vercel.app) | Photography |
+| [grocery-sample-1](https://github.com/StrangeTech-Solutions/grocery-sample-1) | Organic grocery storefront template with featured products and categories, deployed on Vercel | [grocery-sample-1.vercel.app](https://grocery-sample-1.vercel.app) | Grocery |
 
 ---
 
