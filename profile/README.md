@@ -10,7 +10,7 @@
 
 **StrangeTech Solutions** is an IT services organization focused on designing, deploying, and maintaining reliable web infrastructure for businesses in India. We cover end-to-end website delivery — from development, domains, and cloud hosting to business email, foundational SEO, payment integration, and long-term maintenance.
 
-Founded and led by **Ayush** (Computer Science & Data Analytics, IIT Patna), the organization operates on a direct-delivery model: clients communicate directly with the engineer responsible for building and maintaining their systems.
+Founded in 2011, **StrangeTech Solutions** operates on a direct-delivery model: clients work directly with the engineering team responsible for building and maintaining their systems.
 
 ---
 
