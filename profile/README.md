@@ -41,14 +41,14 @@ Founded and led by **Ayush** (Computer Science & Data Analytics, IIT Patna), the
 
 ## Repositories & Selected Work
 
-| Project | Description | Type |
-| :--- | :--- | :--- |
-| [strangetech-solutions](https://github.com/StrangeTech-Solutions/strangetech-solutions) | Official corporate website built with semantic HTML5, CSS3, and vanilla JavaScript, deployed on Cloudflare Pages | Organization |
-| [pharma-sample-1](https://github.com/StrangeTech-Solutions/pharma-sample-1) ([Live](https://pharma-sample-1.vercel.app)) | Pharmaceutical compliance and web platform sample deployed on Vercel | Sample |
-| [pharma-sample-2](https://github.com/StrangeTech-Solutions/pharma-sample-2) ([Live](https://pharma-sample-2.vercel.app)) | Pharma medicine storefront website built with HTML5 and CSS3, deployed on Vercel | Sample |
-| [pharma-sample-3](https://github.com/StrangeTech-Solutions/pharma-sample-3) ([Live](https://pharma-sample-3.vercel.app)) | Online pharmacy frontend sample built with HTML5, CSS3, and JavaScript, deployed on Vercel | Sample |
-| [pharma-sample-4](https://github.com/StrangeTech-Solutions/pharma-sample-4) ([Live](https://pharma-sample-4.vercel.app)) | Pharmacy demo application built with React, Vite, and Tailwind CSS, deployed on Vercel | Sample |
-| [pharma-sample-5](https://github.com/StrangeTech-Solutions/pharma-sample-5) ([Live](https://pharma-sample-5.vercel.app)) | Pharmacy web platform built with Next.js 16 and Tailwind CSS, deployed on Vercel | Sample |
+| Project | Description | Live | Type |
+| :--- | :--- | :--- | :--- |
+| [strangetech-solutions](https://github.com/StrangeTech-Solutions/strangetech-solutions) | Official corporate website built with semantic HTML5, CSS3, and vanilla JavaScript, deployed on Cloudflare Pages | [strangetech-solutions.pages.dev](https://strangetech-solutions.pages.dev) | Organization |
+| [pharma-sample-1](https://github.com/StrangeTech-Solutions/pharma-sample-1) | Pharmaceutical compliance and web platform sample deployed on Vercel | [pharma-sample-1.vercel.app](https://pharma-sample-1.vercel.app) | Sample |
+| [pharma-sample-2](https://github.com/StrangeTech-Solutions/pharma-sample-2) | Pharma medicine storefront website built with HTML5 and CSS3, deployed on Vercel | [pharma-sample-2.vercel.app](https://pharma-sample-2.vercel.app) | Sample |
+| [pharma-sample-3](https://github.com/StrangeTech-Solutions/pharma-sample-3) | Online pharmacy frontend sample built with HTML5, CSS3, and JavaScript, deployed on Vercel | [pharma-sample-3.vercel.app](https://pharma-sample-3.vercel.app) | Sample |
+| [pharma-sample-4](https://github.com/StrangeTech-Solutions/pharma-sample-4) | Pharmacy demo application built with React, Vite, and Tailwind CSS, deployed on Vercel | [pharma-sample-4.vercel.app](https://pharma-sample-4.vercel.app) | Sample |
+| [pharma-sample-5](https://github.com/StrangeTech-Solutions/pharma-sample-5) | Pharmacy web platform built with Next.js 16 and Tailwind CSS, deployed on Vercel | [pharma-sample-5.vercel.app](https://pharma-sample-5.vercel.app) | Sample |
 
 ---
 
